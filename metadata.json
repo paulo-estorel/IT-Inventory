@@ -1,0 +1,6 @@
+{
+  "name": "IT Inventory Management System",
+  "description": "Enterprise IT Inventory Management System for monitoring, managing, tracking, and maintaining IT assets, employees, assignments, maintenance, software licenses, supplies, and reports across departments and branches.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
